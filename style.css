@@ -1,39 +1,33 @@
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
-html{scroll-behavior:smooth}
-body{background:#0f0f0f;color:white;overflow-x:hidden}
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
 
-/* Loader */
-#loader{position:fixed;width:100%;height:100vh;background:#000;display:flex;align-items:center;justify-content:center;z-index:9999}
-.spinner{width:50px;height:50px;border:5px solid #333;border-top:5px solid #b74b4b;border-radius:50%;animation:spin 1s linear infinite}
-@keyframes spin{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}
+body{
+  background:#061a40;
+  color:white;
+  text-align:center;
+}
 
-/* Cursor */
-.cursor{position:fixed;width:15px;height:15px;background:#b74b4b;border-radius:50%;pointer-events:none;transform:translate(-50%,-50%);box-shadow:0 0 15px #b74b4b}
+/* Glow text */
+h1, h2, h3{
+  font-weight:800;
+  text-shadow:0 0 10px #00bfff, 0 0 20px #00bfff;
+}
 
-/* Layout */
-header{display:flex;justify-content:space-between;padding:15px;background:#111}
-nav a{color:white;margin:0 8px;text-decoration:none}
+.logo{
+  font-size:28px;
+  padding:20px;
+}
 
-.hero{padding:50px 20px}
-.hero-container{display:flex;flex-direction:column;align-items:center;text-align:center;gap:20px}
+.hero{
+  margin-top:100px;
+}
 
-.hero-img img{width:160px;height:160px;border-radius:50%;border:3px solid #b74b4b;animation:float 3s infinite}
-@keyframes float{0%{transform:translateY(0)}50%{transform:translateY(-10px)}100%{transform:translateY(0)}}
-
-.hero-text span{color:#b74b4b}
-
-.btn{background:#b74b4b;padding:10px 20px;border-radius:6px;display:inline-block;margin-top:10px}
-
-section{padding:40px 20px;text-align:center}
-
-.cards{display:flex;flex-direction:column;align-items:center}
-.card{background:#1a1a1a;padding:15px;margin:10px;border-radius:10px;width:90%;max-width:280px}
-
-.skill{background:#222;margin:10px auto;width:80%}
-.bar{background:#b74b4b;padding:5px}
-
-footer{padding:20px;background:#111;text-align:center}
-
-/* cursor blink */
-.cursor-text{animation:blink 1s infinite}
-@keyframes blink{0%,50%,100%{opacity:1}25%,75%{opacity:0}}
+/* Highlight name */
+span{
+  color:#00bfff;
+  text-shadow:0 0 15px #00bfff;
+}
