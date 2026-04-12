@@ -1,3 +1,13 @@
+window.onload=function(){
+ document.getElementById("loader").style.display="none";
+}
+
+document.addEventListener("mousemove",e=>{
+ const cursor=document.querySelector(".cursor");
+ cursor.style.top=e.clientY+"px";
+ cursor.style.left=e.clientX+"px";
+});
+
 const words=["AI Creator","Web Developer","Content Creator"];
 let i=0,j=0,current="",del=false;
 
