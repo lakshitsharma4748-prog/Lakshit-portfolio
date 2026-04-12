@@ -4,67 +4,42 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lakshit Portfolio</title>
-
 <link rel="stylesheet" href="style.css">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
-<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 
 <body>
-
-<div id="loader"><div class="spinner"></div></div>
-<div class="cursor"></div>
 
 <header>
   <h1>Lakshit</h1>
   <nav>
     <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#services">Services</a>
-    <a href="#contact">Contact</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
   </nav>
 </header>
 
-<section id="home" class="hero">
-  <div class="hero-container">
-    <div class="hero-img" data-aos="zoom-in">
-      <img src="myphoto.jpg">
-    </div>
-    <div class="hero-text" data-aos="fade-up">
-      <h2>Hi, I'm <span>Lakshit Sharma</span></h2>
-      <h3 class="typing"></h3>
-      <a href="https://wa.me/919466983704" class="btn">Hire Me</a>
-    </div>
+<section id="home">
+  <h2>Hi, I'm Lakshit Sharma</h2>
+  <p class="typing"></p>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="gallery">
+    <div class="item">Project 1</div>
+    <div class="item">Project 2</div>
+    <div class="item">Project 3</div>
   </div>
 </section>
 
-<section id="about" data-aos="fade-up">
-  <h2>About Me</h2>
-  <p>I am an AI content creator and web developer.</p>
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="bar"><span style="width:80%">HTML</span></div>
+  <div class="bar"><span style="width:70%">CSS</span></div>
+  <div class="bar"><span style="width:60%">JavaScript</span></div>
 </section>
-
-<section id="services">
-  <h2 data-aos="fade-up">My Services</h2>
-  <div class="cards">
-    <div class="card" data-aos="zoom-in">Website Development</div>
-    <div class="card" data-aos="zoom-in">AI Content Creation</div>
-  </div>
-</section>
-
-<section id="contact" data-aos="fade-up">
-  <h2>Contact</h2>
-  <p>Phone: +91 9466983704</p>
-  <p>Email: lakshitsharma4748@gmail.com</p>
-  <a href="https://wa.me/919466983704" class="btn">WhatsApp</a>
-</section>
-
-<footer data-aos="fade-up">
-  <p>© 2026 Lakshit Sharma</p>
-</footer>
 
 <script src="script.js"></script>
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script>AOS.init({duration:1000});</script>
-
 </body>
 </html>
