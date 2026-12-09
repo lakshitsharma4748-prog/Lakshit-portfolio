@@ -11,33 +11,31 @@ type Project = {
   href?: string;
 };
 
+// TODO (Lakshit): replace these four placeholders with your real projects —
+// title, one honest sentence about what it is and what you did, and the stack.
 const projects: Project[] = [
   {
-    title: "Nebula Commerce",
-    description:
-      "3D-enhanced e-commerce storefront with real-time product configurators and streaming checkout.",
-    tags: ["Next.js", "Three.js", "Stripe"],
+    title: "Project one",
+    description: "Add a real project here — what it is, your role, and the result.",
+    tags: ["Next.js", "TypeScript"],
     gradient: "from-fuchsia-500 via-purple-500 to-cyan-500",
   },
   {
-    title: "Pulse Analytics",
-    description:
-      "A sleek analytics dashboard with animated charts, cohort explorers and a plugin system.",
-    tags: ["React", "D3", "tRPC"],
+    title: "Project two",
+    description: "Add a real project here — what it is, your role, and the result.",
+    tags: ["React", "Node.js"],
     gradient: "from-cyan-400 via-sky-500 to-indigo-600",
   },
   {
-    title: "Orbit CMS",
-    description:
-      "Headless CMS with a block-based editor, live preview and a visual schema builder.",
-    tags: ["TypeScript", "Postgres", "Prisma"],
+    title: "Project three",
+    description: "Add a real project here — what it is, your role, and the result.",
+    tags: ["Three.js", "WebGL"],
     gradient: "from-amber-400 via-rose-500 to-pink-600",
   },
   {
-    title: "Voxel Playground",
-    description:
-      "WebGPU-powered voxel sandbox with lighting, physics and a mod API runnable in the browser.",
-    tags: ["WebGPU", "Rust/WASM", "R3F"],
+    title: "Project four",
+    description: "Add a real project here — what it is, your role, and the result.",
+    tags: ["Postgres", "Prisma"],
     gradient: "from-emerald-400 via-teal-500 to-cyan-600",
   },
 ];
@@ -84,7 +82,7 @@ function Card({ project, index }: { project: Project; index: number }) {
       <div className="flex h-full flex-col justify-between">
         <div className="flex items-start justify-between">
           <span className="rounded-full border border-white/10 bg-black/40 px-2 py-0.5 text-[10px] uppercase tracking-widest text-white/60">
-            Case study · 0{index + 1}
+            0{index + 1}
           </span>
           <ArrowUpRight className="h-5 w-5 text-white/60 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-white" />
         </div>
@@ -121,7 +119,7 @@ export default function Projects() {
             viewport={{ once: true }}
             className="text-xs uppercase tracking-[0.3em] text-white/50"
           >
-            Selected work
+            Work
           </motion.span>
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
@@ -130,11 +128,11 @@ export default function Projects() {
             transition={{ duration: 0.7 }}
             className="mt-2 text-4xl font-semibold tracking-tight sm:text-5xl"
           >
-            Projects that push the <span className="text-gradient">web forward</span>
+            A few things I&apos;ve <span className="text-gradient">built</span>
           </motion.h2>
         </div>
         <p className="max-w-sm text-sm text-white/60">
-          A mix of client, team and side projects — each with its own constraints, goals and lessons.
+          Client, team and side projects.
         </p>
       </div>
 

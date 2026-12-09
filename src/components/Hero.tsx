@@ -23,10 +23,9 @@ export default function Hero() {
           className="glass mb-6 inline-flex items-center gap-2 rounded-full px-3 py-1 text-xs text-white/70"
         >
           <span className="relative flex h-2 w-2">
-            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
             <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
           </span>
-          Available for new projects · 2026
+          Open to freelance &amp; full-time work
         </motion.div>
 
         <h1 className="flex flex-wrap justify-center gap-x-5 text-5xl font-semibold leading-[1.05] tracking-tight sm:text-7xl md:text-[7rem]">
@@ -49,7 +48,7 @@ export default function Hero() {
           transition={{ delay: 0.5, duration: 0.8 }}
           className="mt-6 max-w-2xl text-balance text-base text-white/70 sm:text-lg"
         >
-          Full-stack web developer building immersive, performant interfaces with
+          Web developer. I build fast, interactive sites with
           <span className="text-white"> React</span>,
           <span className="text-white"> Next.js</span> and
           <span className="text-white"> Three.js</span>.

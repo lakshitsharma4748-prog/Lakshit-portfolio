@@ -22,7 +22,7 @@ export default function Skills() {
             viewport={{ once: true }}
             className="text-xs uppercase tracking-[0.3em] text-white/50"
           >
-            Toolbelt
+            Tools
           </motion.span>
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
@@ -31,11 +31,10 @@ export default function Skills() {
             transition={{ duration: 0.7 }}
             className="mt-2 text-4xl font-semibold tracking-tight sm:text-5xl"
           >
-            A full stack, tuned for <span className="text-gradient">motion & craft</span>
+            What I <span className="text-gradient">work with</span>
           </motion.h2>
           <p className="mt-4 max-w-md text-white/70">
-            I pick tools that let me ship fast without giving up on polish — the stack is just a
-            means to the feeling of a product.
+            The stack I reach for most. I&apos;m comfortable picking up whatever a project needs.
           </p>
 
           <div className="mt-8 grid grid-cols-2 gap-4">

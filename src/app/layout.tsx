@@ -8,7 +8,7 @@ const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"]
 export const metadata: Metadata = {
   title: "Lakshit Sharma — Web Developer",
   description:
-    "Full-stack web developer crafting immersive 3D experiences, delightful UIs and performant web apps.",
+    "Lakshit Sharma — web developer. React, Next.js and Three.js.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

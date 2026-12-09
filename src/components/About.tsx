@@ -1,11 +1,11 @@
 "use client";
 import { motion } from "framer-motion";
 
+// TODO (Lakshit): put real numbers here, or delete the ones that don't apply yet.
 const stats = [
-  { n: "4+", l: "Years building for the web" },
-  { n: "30+", l: "Shipped projects" },
-  { n: "12", l: "Open-source repos" },
-  { n: "∞", l: "Ideas in Figma" },
+  { n: "—", l: "Years coding" },
+  { n: "—", l: "Projects shipped" },
+  { n: "—", l: "Open-source repos" },
 ];
 
 export default function About() {
@@ -33,7 +33,7 @@ export default function About() {
               transition={{ duration: 0.7 }}
               className="mt-2 text-4xl font-semibold tracking-tight sm:text-5xl"
             >
-              I design and build things that <span className="text-gradient">move</span>.
+              A bit about <span className="text-gradient">me</span>.
             </motion.h2>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -42,11 +42,11 @@ export default function About() {
               transition={{ duration: 0.7, delay: 0.1 }}
               className="mt-5 max-w-2xl text-white/70"
             >
-              I&apos;m Lakshit — a web developer who likes blurring the line between
-              interface and interaction. I care about typography, timing, the 60fps
-              of a hover state, and the delta between what a product does and how it
-              <em> feels</em>. I ship in React, Next.js and Three.js, and I&apos;m most
-              at home where design, code and motion overlap.
+              I&apos;m Lakshit, a web developer. I like building sites that are quick,
+              responsive and a little bit fun to use. Most of my work is in React,
+              Next.js and Three.js. This is placeholder text — swap it for a few real
+              sentences about who you are, what you&apos;re working on, and what you
+              want to do next.
             </motion.p>
           </div>
 

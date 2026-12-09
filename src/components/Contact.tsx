@@ -24,8 +24,8 @@ export default function Contact() {
           transition={{ duration: 0.7 }}
           className="mx-auto mt-3 max-w-3xl text-balance text-4xl font-semibold tracking-tight sm:text-6xl"
         >
-          Have a project in mind?{" "}
-          <span className="text-gradient">Let&apos;s make it move.</span>
+          Have something in mind?{" "}
+          <span className="text-gradient">Let&apos;s talk.</span>
         </motion.h2>
         <motion.p
           initial={{ opacity: 0, y: 20 }}
@@ -34,7 +34,7 @@ export default function Contact() {
           transition={{ duration: 0.7, delay: 0.1 }}
           className="mx-auto mt-4 max-w-xl text-white/70"
         >
-          Available for freelance, full-time and collaborations. I usually reply within a day.
+          Open to freelance, full-time and collaborations. Email is the best way to reach me.
         </motion.p>
 
         <motion.div
@@ -64,8 +64,8 @@ export default function Contact() {
       </div>
 
       <div className="mt-10 flex flex-col items-center justify-between gap-4 text-xs text-white/40 sm:flex-row">
-        <span>© 2026 Lakshit Sharma. Crafted with React, Three.js & too much coffee.</span>
-        <span>Made in India · Available worldwide</span>
+        <span>© 2026 Lakshit Sharma</span>
+        <span>Built with Next.js & Three.js</span>
       </div>
     </section>
   );
