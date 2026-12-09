@@ -6,7 +6,7 @@ export default function Contact() {
   return (
     <section id="contact" className="relative mx-auto max-w-7xl px-6 py-32">
       <div className="relative isolate overflow-hidden rounded-3xl border border-white/10 p-10 text-center sm:p-16">
-        <div className="absolute inset-0 -z-10 bg-gradient-to-br from-fuchsia-600/20 via-purple-700/10 to-cyan-500/20" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-br from-violet-600/15 via-violet-800/8 to-transparent" />
         <div className="absolute inset-0 -z-10 grid-bg opacity-50" />
 
         <motion.span

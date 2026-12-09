@@ -26,13 +26,13 @@ function MorphingBlob() {
     <Float speed={2} rotationIntensity={0.6} floatIntensity={1.2}>
       <Icosahedron ref={ref} args={[1.35, 8]}>
         <MeshDistortMaterial
-          color="#a855f7"
-          emissive="#4c1d95"
-          emissiveIntensity={0.4}
-          roughness={0.15}
-          metalness={0.6}
-          distort={0.45}
-          speed={2.2}
+          color="#5b4bb8"
+          emissive="#1e1b3a"
+          emissiveIntensity={0.35}
+          roughness={0.25}
+          metalness={0.5}
+          distort={0.38}
+          speed={1.8}
         />
       </Icosahedron>
     </Float>
@@ -56,13 +56,13 @@ function OrbitRings() {
   return (
     <>
       <group ref={g1}>
-        <Torus args={[2.2, 0.015, 16, 200]}>
-          <meshStandardMaterial color="#06b6d4" emissive="#06b6d4" emissiveIntensity={1.5} />
+        <Torus args={[2.2, 0.012, 16, 200]}>
+          <meshStandardMaterial color="#8b7cf6" emissive="#8b7cf6" emissiveIntensity={0.8} transparent opacity={0.7} />
         </Torus>
       </group>
       <group ref={g2}>
-        <Torus args={[2.6, 0.01, 16, 200]} rotation={[Math.PI / 3, 0, 0]}>
-          <meshStandardMaterial color="#ec4899" emissive="#ec4899" emissiveIntensity={1.4} />
+        <Torus args={[2.6, 0.008, 16, 200]} rotation={[Math.PI / 3, 0, 0]}>
+          <meshStandardMaterial color="#c4bdf0" emissive="#c4bdf0" emissiveIntensity={0.5} transparent opacity={0.5} />
         </Torus>
       </group>
     </>
@@ -72,20 +72,15 @@ function OrbitRings() {
 function FloatingKnots() {
   return (
     <>
-      <Float speed={1.5} rotationIntensity={1} floatIntensity={2}>
-        <TorusKnot args={[0.25, 0.08, 120, 16]} position={[2.6, 1.4, -1]}>
-          <meshStandardMaterial color="#06b6d4" emissive="#0e7490" emissiveIntensity={0.8} metalness={0.8} roughness={0.2} />
+      <Float speed={1.3} rotationIntensity={1} floatIntensity={1.6}>
+        <TorusKnot args={[0.24, 0.07, 120, 16]} position={[2.7, 1.4, -1]}>
+          <meshStandardMaterial color="#8b7cf6" emissive="#2a2550" emissiveIntensity={0.4} metalness={0.7} roughness={0.3} />
         </TorusKnot>
       </Float>
-      <Float speed={1.2} rotationIntensity={1.4} floatIntensity={1.8}>
-        <TorusKnot args={[0.22, 0.07, 120, 16]} position={[-2.8, -1.2, -0.5]}>
-          <meshStandardMaterial color="#ec4899" emissive="#9d174d" emissiveIntensity={0.8} metalness={0.8} roughness={0.2} />
-        </TorusKnot>
-      </Float>
-      <Float speed={1.8} rotationIntensity={0.8} floatIntensity={1.5}>
-        <mesh position={[-2.5, 1.6, -1.5]}>
-          <boxGeometry args={[0.35, 0.35, 0.35]} />
-          <meshStandardMaterial color="#f59e0b" emissive="#92400e" emissiveIntensity={0.6} metalness={0.7} roughness={0.25} />
+      <Float speed={1.1} rotationIntensity={1.2} floatIntensity={1.5}>
+        <mesh position={[-2.8, -1.2, -0.5]}>
+          <icosahedronGeometry args={[0.28, 0]} />
+          <meshStandardMaterial color="#6b6478" emissive="#1a1824" emissiveIntensity={0.3} metalness={0.6} roughness={0.35} />
         </mesh>
       </Float>
     </>
@@ -102,11 +97,11 @@ export default function Hero3D() {
       <Suspense fallback={null}>
         <ambientLight intensity={0.4} />
         <directionalLight position={[5, 5, 5]} intensity={1.2} color="#ffffff" />
-        <pointLight position={[-5, -5, -5]} intensity={0.8} color="#a855f7" />
-        <pointLight position={[5, -3, 2]} intensity={0.6} color="#06b6d4" />
+        <pointLight position={[-5, -5, -5]} intensity={0.7} color="#8b7cf6" />
+        <pointLight position={[5, -3, 2]} intensity={0.4} color="#c4bdf0" />
 
-        <Stars radius={60} depth={30} count={2500} factor={3} saturation={0} fade speed={0.5} />
-        <Sparkles count={60} scale={8} size={2.4} speed={0.5} color="#a855f7" />
+        <Stars radius={60} depth={30} count={2200} factor={3} saturation={0} fade speed={0.4} />
+        <Sparkles count={40} scale={8} size={2} speed={0.4} color="#b8aef0" />
 
         <MorphingBlob />
         <OrbitRings />

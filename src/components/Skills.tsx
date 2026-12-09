@@ -51,7 +51,7 @@ export default function Skills() {
                 <ul className="space-y-1 text-sm text-white/60">
                   {s.items.map((it) => (
                     <li key={it} className="flex items-center gap-2">
-                      <span className="h-1 w-1 rounded-full bg-gradient-to-r from-fuchsia-400 to-cyan-400" />
+                      <span className="h-1 w-1 rounded-full bg-violet-400/80" />
                       {it}
                     </li>
                   ))}
@@ -62,7 +62,7 @@ export default function Skills() {
         </div>
 
         <div className="relative h-[520px] w-full">
-          <div className="absolute inset-0 -z-10 rounded-3xl border border-white/10 bg-gradient-to-br from-fuchsia-500/10 via-transparent to-cyan-500/10" />
+          <div className="absolute inset-0 -z-10 rounded-3xl border border-white/10 bg-gradient-to-br from-violet-500/10 via-transparent to-violet-500/5" />
           <SkillsOrb />
         </div>
       </div>

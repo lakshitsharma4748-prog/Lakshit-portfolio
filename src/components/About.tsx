@@ -13,8 +13,8 @@ export default function About() {
     <section id="about" className="relative mx-auto max-w-7xl px-6 py-32">
       <div className="glass border-gradient relative overflow-hidden rounded-3xl p-8 sm:p-12">
         <div className="absolute inset-0 -z-10 grid-bg opacity-40" />
-        <div className="absolute -top-20 -right-10 -z-10 h-72 w-72 rounded-full bg-fuchsia-500/25 blur-3xl" />
-        <div className="absolute -bottom-20 -left-10 -z-10 h-72 w-72 rounded-full bg-cyan-500/25 blur-3xl" />
+        <div className="absolute -top-20 -right-10 -z-10 h-72 w-72 rounded-full bg-violet-500/15 blur-3xl" />
+        <div className="absolute -bottom-20 -left-10 -z-10 h-72 w-72 rounded-full bg-violet-700/12 blur-3xl" />
 
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-5">
           <div className="lg:col-span-3">

@@ -1,10 +1,10 @@
 @import "tailwindcss";
 
 :root {
-  --background: #05050a;
-  --foreground: #ededed;
-  --accent: #a855f7;
-  --accent-2: #06b6d4;
+  --background: #08080b;
+  --foreground: #e8e8ea;
+  --accent: #8b7cf6;
+  --muted: #9a9aa5;
 }
 
 @theme inline {
@@ -22,15 +22,14 @@ html, body {
 
 body {
   background:
-    radial-gradient(1200px 600px at 10% -10%, rgba(168,85,247,0.18), transparent 60%),
-    radial-gradient(900px 500px at 90% 10%, rgba(6,182,212,0.15), transparent 60%),
-    radial-gradient(800px 500px at 50% 110%, rgba(236,72,153,0.12), transparent 60%),
+    radial-gradient(1100px 600px at 15% -10%, rgba(139,124,246,0.10), transparent 60%),
+    radial-gradient(900px 500px at 85% 5%, rgba(139,124,246,0.06), transparent 60%),
     var(--background);
   min-height: 100vh;
   overflow-x: hidden;
 }
 
-::selection { background: rgba(168,85,247,0.35); color: #fff; }
+::selection { background: rgba(139,124,246,0.3); color: #fff; }
 
 .glass {
   background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
@@ -40,7 +39,7 @@ body {
 }
 
 .text-gradient {
-  background: linear-gradient(90deg, #a855f7 0%, #06b6d4 50%, #ec4899 100%);
+  background: linear-gradient(180deg, #ffffff 0%, #b8aef0 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -54,7 +53,7 @@ body {
   content: "";
   position: absolute; inset: 0; border-radius: inherit;
   padding: 1px;
-  background: linear-gradient(135deg, rgba(168,85,247,0.6), rgba(6,182,212,0.6), rgba(236,72,153,0.6));
+  background: linear-gradient(135deg, rgba(255,255,255,0.14), rgba(139,124,246,0.2));
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
   -webkit-mask-composite: xor;
           mask-composite: exclude;

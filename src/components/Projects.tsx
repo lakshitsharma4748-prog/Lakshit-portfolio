@@ -18,25 +18,25 @@ const projects: Project[] = [
     title: "Project one",
     description: "Add a real project here — what it is, your role, and the result.",
     tags: ["Next.js", "TypeScript"],
-    gradient: "from-fuchsia-500 via-purple-500 to-cyan-500",
+    gradient: "from-violet-500/80 via-violet-600/40 to-transparent",
   },
   {
     title: "Project two",
     description: "Add a real project here — what it is, your role, and the result.",
     tags: ["React", "Node.js"],
-    gradient: "from-cyan-400 via-sky-500 to-indigo-600",
+    gradient: "from-indigo-500/80 via-indigo-600/40 to-transparent",
   },
   {
     title: "Project three",
     description: "Add a real project here — what it is, your role, and the result.",
     tags: ["Three.js", "WebGL"],
-    gradient: "from-amber-400 via-rose-500 to-pink-600",
+    gradient: "from-violet-400/70 via-purple-600/40 to-transparent",
   },
   {
     title: "Project four",
     description: "Add a real project here — what it is, your role, and the result.",
     tags: ["Postgres", "Prisma"],
-    gradient: "from-emerald-400 via-teal-500 to-cyan-600",
+    gradient: "from-slate-400/60 via-violet-600/40 to-transparent",
   },
 ];
 
