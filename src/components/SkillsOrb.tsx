@@ -37,6 +37,7 @@ function Cloud() {
       {points.map((p, i) => (
         <Billboard key={i} position={[p.x, p.y, p.z]}>
           <Text
+            font="/skill-font.ttf"
             fontSize={0.22}
             color="#ffffff"
             anchorX="center"
